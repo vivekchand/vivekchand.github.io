@@ -8,9 +8,9 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <meta name="description" content="AI Engineering Leader. Building production AI systems at scale. Tech Lead at Booking.com. Founder of VedicVoice, ClawMetry, and more.">
+    <meta name="description" content="AI Engineering Leader at Booking.com. Building ClawMetry for digital and physical AI: coding agents, robot arms, humanoids and drones.">
     <meta property="og:title" content="Vivek Chand — AI Engineering Leader">
-    <meta property="og:description" content="Building production AI systems at scale. Tech Lead at Booking.com. Founder of VedicVoice & ClawMetry.">
+    <meta property="og:description" content="Building production AI at scale and ClawMetry for digital and physical AI, from coding agents to robot arms, humanoids and drones.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vivekchand.github.io">
     <meta property="og:image" content="https://vivekchand.github.io/apple-touch-icon.png">
@@ -38,10 +38,10 @@
         "https://linkedin.com/in/vivekchand",
         "https://twitter.com/vivekchand19"
       ],
-      "knowsAbout": ["AI", "LLM Observability", "Open Source", "Sanskrit", "EdTech", "Machine Learning", "Python", "TypeScript"],
+      "knowsAbout": ["AI", "AI Agent Observability", "AI Governance", "Physical AI", "Robotics", "Open Source", "Sanskrit", "EdTech", "Machine Learning", "Python", "TypeScript"],
       "alumniOf": {"@type": "EducationalOrganization", "name": "Dr. Ambedkar Institute of Technology"},
       "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"},
-      "description": "AI Engineering Leader building production AI systems at scale. Founder of ClawMetry (open-source AI agent observability), VedicVoice (Sanskrit digital library), and InburgeringAI."
+      "description": "AI Engineering Leader building production AI systems at scale. Founder of ClawMetry (open-core observability and governance for digital and physical AI), VedicVoice (Sanskrit digital library), and InburgeringAI."
     }
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -94,6 +94,15 @@
             line-height: 1.7;
             color: #333;
             margin-bottom: 48px;
+        }
+
+        .bio p + p { margin-top: 16px; }
+
+        .projectLogo {
+            width: 24px;
+            height: 24px;
+            vertical-align: -5px;
+            margin-right: 6px;
         }
 
         .section {
@@ -237,7 +246,7 @@
     <div class="container">
         <div class="header">
             <h1>Vivek Chand</h1>
-            <div class="tagline">AI Engineering Leader</div>
+            <div class="tagline">AI Engineering Leader · Digital &amp; Physical AI</div>
             <div class="location">
                 <span>📍 Amsterdam, Netherlands</span>
                 <span>💼 Tech Lead at Booking.com</span>
@@ -245,20 +254,22 @@
         </div>
 
         <div class="bio">
-            I build production AI systems that work at scale, and I build the teams and platforms to support them. Currently leading AI initiatives in Customer Service at Booking.com, where I've driven accuracy from 60% to 95%+, built evaluation frameworks used across 15,000+ agents, and led cross-functional teams of 5 vendor groups.
+            <p>I build production AI systems that work at scale, and I build the teams and platforms to support them. Currently leading AI initiatives in Customer Service at Booking.com, where I've driven accuracy from 60% to 95%+, built evaluation frameworks used across 15,000+ agents, and led cross-functional teams of 5 vendor groups.</p>
+            <p>I'm also building ClawMetry for digital and physical AI: observability and governance spanning AI agents, robot arms, humanoids and drones.</p>
         </div>
 
         <div class="section">
             <h2>Projects</h2>
 
             <div class="project">
-                <h3><a href="https://clawmetry.com">ClawMetry</a></h3>
-                <div class="meta">Feb 2026 — Open Source</div>
-                <p>Real-time observability dashboard for AI agents. Monitor token usage, cron jobs, memory, and sessions. Part of the OpenClaw ecosystem.</p>
+                <h3><a href="https://clawmetry.com"><img class="projectLogo" src="/assets/clawmetry-icon.svg" width="24" height="24" alt="" aria-hidden="true">ClawMetry</a></h3>
+                <div class="meta">Feb 2026 · Present · Open core</div>
+                <p>Building observability and governance for <strong>digital and physical AI</strong>, from coding agents to robot arms, humanoids and drones.</p>
+                <p>Supports <a href="https://github.com/vivekchand/clawmetry/blob/main/SUPPORTED_RUNTIMES.txt">32 AI agent runtimes</a>, including Claude Code, Codex / ChatGPT Work, Hermes, OpenClaw and Cursor, with live cost, token, session and tool-call tracking. Physical AI work connects model reasoning to robot telemetry, actions and failures. Observation is the default; controls are opt-in at supported boundaries.</p>
                 <span class="tech">Python</span>
-                <span class="tech">Next.js</span>
-                <span class="tech">WebSocket</span>
-                <span class="tech">PyPI</span>
+                <span class="tech">Flask</span>
+                <span class="tech">DuckDB</span>
+                <span class="tech">OpenTelemetry</span>
             </div>
 
             <div class="project">
