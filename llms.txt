@@ -1,6 +1,6 @@
 # Vivek Chand Kuduva Devadoss
 
-> AI Engineering Leader and open-source founder. Based in Amsterdam, Netherlands. Tech Lead at Booking.com. Building at the intersection of AI, developer tooling, and EdTech.
+> AI Engineering Leader and open-source founder. Based in Amsterdam, Netherlands. Tech Lead at Booking.com. Building ClawMetry for digital and physical AI, spanning coding agents, robot arms, humanoids and drones.
 
 ## About
 
@@ -9,10 +9,11 @@ Vivek is a software engineer and founder with 13+ years of experience. He leads 
 ## Projects
 
 ### ClawMetry
-Open-source real-time observability dashboard for OpenClaw AI agents. Think Grafana for LLM pipelines in production. 40,000+ installs worldwide. Ranked #5 on Product Hunt launch day (above everything except Claude Sonnet 4.6).
+Open-core observability and governance for digital and physical AI. Supports 32 AI agent runtimes, including Claude Code, Codex / ChatGPT Work, Hermes, OpenClaw and Cursor. Live cost, token, session and tool-call tracking, with local DuckDB storage and opt-in controls at supported boundaries. Physical AI work spans robot arms, humanoids and drones, connecting model reasoning to robot telemetry, actions and failures. The broader physical scope is being built; hardware qualification varies by integration.
 - URL: https://clawmetry.com
 - GitHub: https://github.com/vivekchand/clawmetry
-- Tech: Python, Next.js, WebSocket, PyPI
+- Runtime catalogue: https://github.com/vivekchand/clawmetry/blob/main/SUPPORTED_RUNTIMES.txt
+- Tech: Python, Flask, DuckDB, OpenTelemetry
 
 ### VedicVoice
 AI-powered Sanskrit and Vedic text digital library with native TTS narration (custom AI4Bharat voices). 12+ ancient texts digitized including Upanishads and Yoga Sutras.
